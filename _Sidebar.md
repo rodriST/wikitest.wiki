@@ -1,6 +1,6 @@
 custom sidebar
 
-config
+_Config
 
 implementation
 
