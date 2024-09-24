@@ -1,6 +1,6 @@
 custom sidebar
 
-_Config
+[Config](config/Config.md)
 
 implementation
 
